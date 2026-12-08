@@ -1,0 +1,6 @@
+project: savantenvs/mvfst
+target: fuzz_app_token
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_app_token
+    libfuzzer: true
+    timeout: 5

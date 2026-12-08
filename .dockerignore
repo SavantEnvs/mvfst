@@ -1,0 +1,13 @@
+# .dockerignore for the commit-image build: bake in the FULL repo (including .git);
+# drop only local build outputs. NOTE: upstream's build/ dir is source (fbcode_builder CMake
+# modules), so it is NOT ignored here.
+/mayhem/build-fuzz/
+/mayhem/build-tests/
+/mayhem/out/
+*.o
+*.a
+*.so
+**/__pycache__/
+.DS_Store
+*.swp
+*~
