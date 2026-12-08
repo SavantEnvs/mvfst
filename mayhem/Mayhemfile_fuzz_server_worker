@@ -1,0 +1,9 @@
+project: savantenvs/mvfst
+target: fuzz_server_worker
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_server_worker/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_server_worker
+    libfuzzer: true
+    timeout: 10

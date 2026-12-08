@@ -1,0 +1,4 @@
+# build directories written by mayhem/build.sh
+/build-fuzz/
+/build-tests/
+/out/
